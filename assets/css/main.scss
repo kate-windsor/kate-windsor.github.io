@@ -441,11 +441,6 @@ body.square-author-image .sidebar.sticky {
 }
 
 /* The Egg image: offset on desktop, fit to screen on mobile */
-.egg-notes-image {
-  width: 200%;
-  max-width: none;
-  margin-left: -50%;
-}
 
 @media (max-width: 767px) {
   .egg-notes-image {
