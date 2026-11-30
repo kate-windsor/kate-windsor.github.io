@@ -1,6 +1,7 @@
 ---
 title: "Wishing you the happiness of The Egg"
 layout: single
+comments: true
 ---
 I went to see the penultimate production of Noah Masterson's The Egg at The Rosette theater on Friday, November 20th. In lieu of a traditional article format, below are my annotated notes from the show.
 
