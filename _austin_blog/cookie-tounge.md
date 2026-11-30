@@ -1,6 +1,7 @@
 ---
 title: "Welcome on board the Cookie Tounge"
 layout: single
+comments: true
 ---
 
 Have you ever wanted to step into a stranger’s half-remembered dream? On a summery Thursday night, I went down to the Vortex theatre to see Cookie Tongue (Omer Gal) and their puppeteering partner Sweet Oddity realize a vision akin to what you might expect from a couple of kids playing make believe in their living room, but with production value and an audience.   
